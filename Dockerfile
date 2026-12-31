@@ -1,5 +1,5 @@
 # Build stage
-FROM oven/bun:1.3.0 AS build
+FROM oven/bun:1.5.0 AS build
 
 WORKDIR /app
 
@@ -14,7 +14,7 @@ COPY public/ ./public/
 RUN bun run build
 
 # Production stage
-FROM oven/bun:1.3.0-alpine
+FROM oven/bun:1.5.0-alpine
 
 WORKDIR /app
 
